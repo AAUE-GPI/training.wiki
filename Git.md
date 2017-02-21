@@ -36,7 +36,9 @@ Depois de ter o e-mail da universidade como primário podem reclamar [este pack]
 # Fork
 ============
 
-Um Fork é uma cópia vossa do projecto, é a vossa área de trabalho onde podem errar à vontade que só entra no principal o que deve. Para fazer um fork de um projecto clicam neste botão ![image](https://cloud.githubusercontent.com/assets/16468676/23148169/f6439056-f7db-11e6-828c-de84e534f87b.png) ao abrirem o repositório. Isto irá criar um repositório na vossa conta com o formato `<user>/<repositorio>`, por exemplo `jreys/site-aaue`.
+Um Fork é uma cópia vossa do projecto, é a vossa área de trabalho onde podem errar à vontade que só entra no principal o que deve. Para fazer um fork de um projecto clicam neste botão quando entrarem no repositório:
+![image](https://cloud.githubusercontent.com/assets/16468676/23148169/f6439056-f7db-11e6-828c-de84e534f87b.png)
+Isto irá criar um repositório na vossa conta com o formato `<user>/<repositorio>`, por exemplo `jreys/site-aaue`.
 
 # Primeiro Clone
 ============
