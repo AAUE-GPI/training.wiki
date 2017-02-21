@@ -61,6 +61,7 @@ Para enviarem o vosso código têm de trabalhar sobre o clone que fizeram, quer 
 
 ```
 $ git checkout master # caso não estejam nesta branch façam este comando
+$ git remote add upstream <link do repo original> # o link é igual ao link do clone mas do repositório principal, exemplo https://github.com/AAUE-GPI/training.git
 $ git pull upstream master # actualizar o repositório local
 $ git checkout -b <nome_da_branch> # criar uma branch e começar a trabalhar nela
 $ git add <ficheiros> # façam add do caminho para os ficheiros em que tocaram ou que querem submeter já (os rascunhos por exemplo não precisam de adicionar)
