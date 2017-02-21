@@ -4,7 +4,7 @@
   * [Registo](#registo)
   * [Fork](#fork)
   * [Primeiro Clone](#primeiro-clone)
-  * [Enviar Alterações](#enviar-alteracoes)
+  * [Enviar Alterações](#enviar-alterações)
   * [Pull Request](#pull-request)
 
 
