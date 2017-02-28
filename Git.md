@@ -46,10 +46,10 @@ Isto irá criar um repositório na vossa conta com o formato `<user>/<repositori
 Depois do Fork têm de clonar o repositório para o vosso computador para poder trabalhar localmente:
 ```
 $ cd /home/user/Documents
-$ git clone https://github.com/AAUE-GPI/training.git
+$ git clone https://github.com/jreys/training.git
 ```
 
-Isto foi só um exemplo para este repositório, para saberem o link real é clicarem no botão clone ![image](https://cloud.githubusercontent.com/assets/16468676/23148287/97ca90fa-f7dc-11e6-8ab2-12bf2257f38d.png)
+Isto foi só um exemplo para o meu utilizador, para saberem o link real é clicarem no botão clone ![image](https://cloud.githubusercontent.com/assets/16468676/23148287/97ca90fa-f7dc-11e6-8ab2-12bf2257f38d.png)
 e irá aparecer o link que deverão colocar à frente do comando.
 
 # Enviar Alterações
