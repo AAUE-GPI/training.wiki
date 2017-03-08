@@ -55,7 +55,7 @@ e irá aparecer o link que deverão colocar à frente do comando.
 # Enviar Alterações
 ============
 
-Ao chegar aqui já estamos a trabalhar mesmo com o git, fizeram as vossas alterações e agora querem enviar para o repositório, para entender tudo o que aqui se passa devem ler [isto](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control), [isto](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) e [isto](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell), sem ler isto não irão entender nada do que se vai passar a seguir.
+Ao chegar aqui já estamos a trabalhar mesmo com o git, fizeram as vossas alterações e agora querem enviar para o repositório, para entender tudo o que aqui se passa devem ler [isto](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control), [isto](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) e [isto](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell), sem ler isto não irão entender nada do que se vai passar a seguir. (Se não querem mesmo ler tantos docs leiam [isto](http://thewebstop.blogspot.com/2017/03/git-basic-commands.html) mas recomendo mesmo que leiam a documentação oficial só para entenderem o porquê das coisas)
 
 Para enviarem o vosso código têm de trabalhar sobre o clone que fizeram, quer seja de raíz (nada no repositório) ou já exista lá código. Vou comentar com um `#` o que está a acontecer:
 
